@@ -156,3 +156,34 @@ body {
 .subscribe-form__button:hover {
     background-color: #0056b3;
 }
+
+@media (max-width: 768px) {
+    .header__container {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center; 
+    }
+
+    .header__nav {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center; 
+    }
+
+    .subscribe-form {
+        flex-direction: column;
+    }
+
+    .subscribe-form__input {
+        border-radius: 5px 5px 0 0; 
+        border-right: 1px solid #ccc;
+    }
+
+    .subscribe-form__button {
+        border-radius: 0 0 5px 5px;
+    }
+
+    .card {
+        max-width: none;
+    }
+}
